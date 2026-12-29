@@ -137,6 +137,7 @@ vless://c60cd62f-8dc5-415f-826b-abb7856027d1@kala.fortresshost.ir:443?mode=auto&
 vless://da0aefed-1166-4020-b855-8f3ff16729ca@85d7c15fb5b2.xorvia.ir:443?alpn=h2%2Chttp%2F1.1&encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=google.com&type=tcp&allowInsecure=1&insecure=1#🇩🇪DE-🚀@VPNine1
 vless://a7eb55b9-4309-4c82-a50b-913ea60afa58@196.240.6.130:443?security=tls&sni=google.com&alpn=h2&fp=chrome&type=xhttp&path=%2F&mode=auto&allowInsecure=1&insecure=1#@proxy_online_net
 vless://b7ee2aa5-f439-4de9-8cda-17bf5c01155d@5.180.52.135:443?security=tls&alpn=h2%2Chttp%2F1.1&encryption=none&insecure=1&headerType=none&fp=chrome&type=tcp&allowInsecure=1&flow=xtls-rprx-vision&sni=google.com#@NexGozar
+vless://2a30e0a3-ec32-4524-b928-5a0d44da3b1e@pl1.efv.me:443?mode=stream-one&path=%2Fapi%2Fv2%2Fupload%2F498aee2dc35eba90cf437ae8&security=tls&encryption=none&insecure=1&host=pl1.efv.me&fp=chrome&type=xhttp&allowInsecure=1&sni=google.com#🇵🇱
 vless://d3ef4b75-1bd6-4e0f-9c85-f30acd846006@194.77.69.247:443?encryption=none&type=tcp&security=tls&sni=google.com&fp=chrome&flow=xtls-rprx-vision&allowInsecure=1&insecure=1#@V2rayNPVTConfig
 vless://297df900-66da-4427-8261-3f6cdb524015@196.240.5.35:443?mode=auto&path=%2F&security=tls&encryption=none&insecure=1&fp=chrome&type=xhttp&allowInsecure=1&sni=google.com#@hex_proxy
 vless://eaeb9077-b90c-45e3-a52c-da847f5f86d7@v5p.sabermusic.ir:443?security=tls&encryption=none&headerType=none&fp=chrome&type=tcp&allowInsecure=1&sni=google.com&insecure=1#🇮🇷
