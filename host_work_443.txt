@@ -25,6 +25,7 @@ vmess://eyJhZGQiOiAiMjIuNzJpbWcueHl6IiwgImFpZCI6IDAsICJob3N0IjogIjIyLjcyaW1nLnh5
 vless://3835ddf1-0858-47f9-9bf4-38e6b9db5aa2@2.27.197.1:443?sni=google.com&fp=firefox&security=tls&allowInsecure=1&insecure=1#%F0%9F%87%BA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20vless-US-1...%20%232
 vless://e13ff430-227d-4a6b-b890-20a0851699b9@107.149.126.51:443?allowInsecure=1&sni=google.com&flow=xtls-rprx-vision&fp=chrome&security=tls&insecure=1#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
 vless://176717a3-604f-4ff4-85f6-f01c6a6442b1@107.149.188.208:443?allowInsecure=1&sni=google.com&flow=xtls-rprx-vision&fp=chrome&security=tls&insecure=1#%E6%96%B0%E5%8A%A0%E5%9D%A12%7C%40ripaojiedian
+vless://df77b09e-a079-4a2d-a382-c1e0dae18107@132.226.225.37:443?security=tls&flow=xtls-rprx-vision&sni=google.com&type=tcp&fp=chrome&allowInsecure=1&insecure=1#RELAY🚩
 vless://cd77623e-2363-4589-be00-6eab19ef3c6f@pl.bubahero.com:443?sni=google.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls&allowInsecure=1&insecure=1#%F0%9F%87%B5%F0%9F%87%B1PL_2%7C2.0MB/s
 vless://940fe5ca-aabe-476b-8670-1eb50ceb325e@191.223.39.187:443?allowInsecure=1&sni=google.com&flow=xtls-rprx-vision&fp=chrome&security=tls&insecure=1#%E9%A6%99%E6%B8%AF2%7C%40ripaojiedian
 vless://f7a7f0a5-b321-4572-9e76-12d733d294fc@104.192.82.52:443?allowInsecure=1&sni=google.com&flow=xtls-rprx-vision&fp=chrome&security=tls&insecure=1#%E5%8F%B0%E6%B9%BE%7C%40ripaojiedian
